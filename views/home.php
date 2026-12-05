@@ -1,0 +1,3 @@
+    <title>Accueil</title>
+
+<h1>Bienvenue sur ma page d'accueil</h1>

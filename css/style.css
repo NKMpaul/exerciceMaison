@@ -1,0 +1,22 @@
+body{
+    text-align: center;
+}
+
+nav{
+    height: 10vh;
+    background-color: beige;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+a{
+    text-decoration: none;
+}
+
+a:hover{
+    background-color: aqua;
+    padding: 5px;
+}
